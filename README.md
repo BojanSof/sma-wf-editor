@@ -30,6 +30,11 @@ The software is structured in two main panes:
 The `File` menu allows to load and save watch face files.
 The `Tools` menu allows to create `GIF` preview for the current watch face, but also export all the image resources used in the loaded/created watch face.
 
+To run the GUI, execute the following command in shell:
+```
+uv run sma_wf_creator.py
+```
+
 ![SMA watch face creator structure](images/sma-wf-creator.png)
 
 ## Format
